@@ -1,0 +1,11 @@
+GET http://localHost:3000
+
+###
+POST http://localHost:3000/api/register
+Content-Type: application/json
+
+{
+  "name": "Melon",
+  "email": "melon@example.com",
+  "password": "Password@123"
+}
